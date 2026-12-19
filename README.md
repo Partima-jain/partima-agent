@@ -4,6 +4,8 @@ A personal voice and call agent for Partima Jain. It talks about her skills, exp
 
 The agent answers only from `data/profile.md`.
 
+Live demo: [https://partima-jain.github.io/partima-agent/](https://partima-jain.github.io/partima-agent/)
+
 ## Demo
 
 Watch the Loom walkthrough: [Meet Partima, AI Developer at Stulink](https://www.loom.com/share/690b35204ae94cd3bf365e876ad85bd1)
@@ -29,6 +31,8 @@ uvicorn server.app:app --reload --port 8787
 ```
 
 Open [http://127.0.0.1:8787](http://127.0.0.1:8787).
+
+The public page runs in the browser, so Chat, Voice, and the browser call work on GitHub Pages with no API key. The FastAPI service is the local backend version of the same flow.
 
 ## Real phone calls
 
