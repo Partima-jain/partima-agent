@@ -1,0 +1,130 @@
+:root {
+  --bg: #0f1412;
+  --card: #18211d;
+  --ink: #f4efe6;
+  --muted: #b7c0b8;
+  --line: #2b3932;
+  --accent: #7dcea0;
+  --call: #1f8f4e;
+  --hang: #c44536;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, #1d2b24, transparent 40%),
+    var(--bg);
+  font: 16px/1.5 "Avenir Next", "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+.phone, .panel, .facts {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.phone { text-align: center; }
+
+.kicker {
+  margin: 0 0 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #244233;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 28px;
+}
+
+h1, h2 { margin: 0 0 8px; }
+.role, .hint, .status, .timer { color: var(--muted); }
+.status { min-height: 24px; }
+.timer { font-variant-numeric: tabular-nums; letter-spacing: 0.08em; }
+
+.call-actions, .row, .mode-switch, .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+button, a { font: inherit; }
+button {
+  border: 1px solid var(--line);
+  background: #213028;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button.primary, button.call { background: var(--call); border-color: var(--call); }
+button.hang { background: var(--hang); border-color: var(--hang); }
+
+.hint { font-size: 14px; }
+
+.transcript {
+  min-height: 220px;
+  max-height: 340px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+  background: #121a16;
+}
+
+.bubble {
+  max-width: 85%;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 14px;
+}
+
+.bubble.agent { background: #244233; }
+.bubble.user { margin-left: auto; background: #2a3330; }
+
+label { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+textarea {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #121a16;
+  color: var(--ink);
+  padding: 12px;
+}
+
+.facts { margin-top: 16px; }
+.facts ul { padding-left: 18px; color: var(--muted); }
+.facts a { color: var(--accent); }
+.error { color: #ffb4a8; }
+
+.chips button { font-size: 13px; }
+
+@media (max-width: 840px) {
+  main { grid-template-columns: 1fr; }
+}

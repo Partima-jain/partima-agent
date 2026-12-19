@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Partima Jain · Voice and Call Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="phone" aria-label="Call agent">
+        <p class="kicker">Personal voice and call agent</p>
+        <div class="avatar" aria-hidden="true">PJ</div>
+        <h1>Partima Jain</h1>
+        <p class="role">AI / Python Developer · Voice AI · RAG · FastAPI</p>
+        <p id="call-status" class="status">Ready to take a call</p>
+        <p id="timer" class="timer" hidden>00:00</p>
+
+        <div class="call-actions">
+          <button type="button" id="call-btn" class="call">Call agent</button>
+          <button type="button" id="hang-btn" class="hang" hidden>Hang up</button>
+          <button type="button" id="mute-btn" hidden>Mute mic</button>
+        </div>
+
+        <p class="hint">Chat is text only. Call starts with Hello, then Partima's agent offers spoken help. Answers stay on her profile.</p>
+      </section>
+
+      <section class="panel">
+        <div class="mode-switch">
+          <button type="button" id="voice-mode" class="primary">Voice</button>
+          <button type="button" id="chat-mode">Chat</button>
+        </div>
+
+        <div class="chips" id="chips"></div>
+
+        <div id="transcript" class="transcript" aria-live="polite"></div>
+
+        <form id="ask-form">
+          <label>
+            Ask about Partima
+            <textarea id="question" rows="2" placeholder="What are your skills?" required></textarea>
+          </label>
+          <div class="row">
+            <button type="submit" class="primary">Send</button>
+            <button type="button" id="listen-btn">Hold to talk</button>
+          </div>
+        </form>
+        <p id="error" class="error" hidden></p>
+
+        <aside class="facts">
+          <h2>On this call</h2>
+          <ul>
+            <li>Remote job, 5 days a week</li>
+            <li>Open for freelance work</li>
+            <li>+91 946 840 5180</li>
+            <li>parigarg211@gmail.com</li>
+          </ul>
+          <p>
+            <a href="https://www.linkedin.com/in/partima-jain">LinkedIn</a>
+            ·
+            <a href="https://partima-portfolio-smow.vercel.app">Portfolio</a>
+            ·
+            <a href="https://github.com/Partima-jain">GitHub</a>
+          </p>
+        </aside>
+      </section>
+    </main>
+    <script src="agent.js?v=echo3"></script>
+    <script src="app.js?v=echo3"></script>
+  </body>
+</html>
